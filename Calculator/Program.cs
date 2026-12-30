@@ -31,6 +31,7 @@ namespace Calculator
                 case "/":
                     Console.WriteLine("Result = " + (num1 / num2));
                     break;
+
                 case "%":
                     Console.WriteLine("Result = " + (num1 % num2));
                     break;
